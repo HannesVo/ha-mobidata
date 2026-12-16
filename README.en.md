@@ -22,6 +22,6 @@ The counters measure observed intervals, not billable charging sessions. Downtim
 
 ## Privacy and removal
 
-Search coordinates and filters are sent to MobiData BW; no API key or vehicle telemetry is required. The location selector/map uses HA's configured map services. Public EVSE IDs can reveal monitored locations: inspect diagnostics before sharing.
+Search coordinates and filters are sent to MobiData BW; no API key or vehicle telemetry is required. The location selector/map uses HA's configured map services. Using its optional address search sends the query directly to OpenStreetMap, as indicated in the dialog. Public EVSE IDs can reveal monitored locations: inspect diagnostics before sharing.
 
 Remove an entry in Settings → Devices & services to remove its local observation totals, then uninstall with HACS and restart if desired. HA Recorder retention is managed separately. [Issues](https://github.com/HannesVo/ha-mobidata/issues) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Detailed German documentation](README.md).

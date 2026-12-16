@@ -19,7 +19,7 @@ Unabhängige Custom Integration für öffentliche Ladepunkte aus MobiData BW / O
 4. Die Trefferliste ist nach Entfernung sortiert und zeigt Adresse, Betreiber, Kennung, Anschlussleistung und Status. Gewünschte Ladepunkte auswählen (maximal 50 je Auswahl).
 5. Unter **Optionen** erneut suchen, Radius und Filter verändern und Punkte hinzufügen oder abwählen. Bisher ausgewählte Punkte bleiben auch außerhalb eines neuen Suchradius auswählbar. Bereits in anderen Integrationseinträgen verwendete Punkte werden nicht erneut angeboten.
 
-Der Suchpunkt und Suchfilter werden an MobiData BW übertragen. Es werden weder Fahrzeugdaten noch Nutzerkonten benötigt. Die Kartendarstellung stammt aus dem HA-Standortselektor und kann dessen Kartendienste verwenden. Es gibt keine zusätzliche Geocoding- oder Adresssuchanfrage an Drittanbieter.
+Der Suchpunkt und Suchfilter werden an MobiData BW übertragen. Es werden weder Fahrzeugdaten noch Nutzerkonten benötigt. Die Kartendarstellung stammt aus dem HA-Standortselektor und kann dessen Kartendienste verwenden. Bei Verwendung der integrierten Adresssuche sendet der HA-Standortselektor die Suchanfrage direkt an OpenStreetMap; dessen Datenschutzhinweis wird im Dialog angezeigt.
 
 **Schöttlstraße zum Ausprobieren:** Mittelpunkt 48.109 / 11.537, Radius 100 m, Betreiber `SWM`. Die vier ursprünglichen Kennungen sind `CO_4896` bis `CO_4899`. Treffer aus dem Bundesnetzagentur-Register ohne Live-Status werden nicht angeboten.
 

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: MobiData API status and documentation
+    url: https://api.mobidata-bw.de/
+    about: Data is supplied by MobiData BW and the charging point operators.

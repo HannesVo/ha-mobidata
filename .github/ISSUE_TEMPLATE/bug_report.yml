@@ -1,0 +1,25 @@
+name: Bug report / Fehler melden
+description: Report a reproducible integration problem. Never include tokens or your full HA configuration.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Integration version and Home Assistant version
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Expected and actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant redacted logs
+      description: Remove personal locations, account details and credentials.
+      render: text

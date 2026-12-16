@@ -1,0 +1,130 @@
+{
+  "title": "MobiData Ladepunkte",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nahe Ladepunkte suchen",
+        "description": "Der Suchpunkt ist mit deinem HA-Standort vorbelegt und auf der Karte verschiebbar. Koordinaten und Suchfilter werden an MobiData BW übertragen. Kein API-Schlüssel erforderlich. Anschlussleistung ist keine gemessene Live-Leistung.",
+        "data": {
+          "name": "Name der Auswahl",
+          "location": "Suchmittelpunkt (Karte)",
+          "radius": "Suchradius",
+          "operator": "Betreiber enthält (optional)",
+          "min_power": "Mindest-Anschlussleistung",
+          "interval": "Abrufintervall",
+          "source_max_age": "Maximales Alter der Quelldaten (0 = Altersprüfung aus)"
+        }
+      },
+      "select": {
+        "title": "Ladepunkte auswählen",
+        "description": "{count} Ladepunkte gefunden, nach Entfernung sortiert. Bis zu 50 Punkte auswählen. In den Optionen kannst du später erneut suchen und die Auswahl ändern.",
+        "data": {
+          "selected": "Ladepunkte",
+          "new_search": "Suche ändern statt Auswahl speichern"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Die API ist nicht erreichbar oder begrenzt die Abfragen. Später erneut versuchen oder Radius verkleinern.",
+      "invalid_response": "Die API hat unerwartete Daten geliefert.",
+      "no_results": "Keine neuen Ladepunkte gefunden. Radius vergrößern oder Filter ändern. Bereits konfigurierte Punkte werden nicht erneut angeboten.",
+      "select_one": "Mindestens einen Ladepunkt auswählen.",
+      "too_many_selected": "Maximal 50 Ladepunkte pro Auswahl.",
+      "invalid_selection": "Die Auswahl ist ungültig. Bitte neu suchen."
+    },
+    "abort": {
+      "already_configured": "Diese Auswahl ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Nahe Ladepunkte suchen",
+        "description": "Der Suchpunkt ist mit deinem HA-Standort vorbelegt und auf der Karte verschiebbar. Koordinaten und Suchfilter werden an MobiData BW übertragen. Kein API-Schlüssel erforderlich. Anschlussleistung ist keine gemessene Live-Leistung.",
+        "data": {
+          "name": "Name der Auswahl",
+          "location": "Suchmittelpunkt (Karte)",
+          "radius": "Suchradius",
+          "operator": "Betreiber enthält (optional)",
+          "min_power": "Mindest-Anschlussleistung",
+          "interval": "Abrufintervall",
+          "source_max_age": "Maximales Alter der Quelldaten (0 = Altersprüfung aus)"
+        }
+      },
+      "select": {
+        "title": "Ladepunkte auswählen",
+        "description": "{count} Ladepunkte gefunden, nach Entfernung sortiert. Bis zu 50 Punkte auswählen. In den Optionen kannst du später erneut suchen und die Auswahl ändern.",
+        "data": {
+          "selected": "Ladepunkte",
+          "new_search": "Suche ändern statt Auswahl speichern"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Die API ist nicht erreichbar oder begrenzt die Abfragen. Später erneut versuchen oder Radius verkleinern.",
+      "invalid_response": "Die API hat unerwartete Daten geliefert.",
+      "no_results": "Keine neuen Ladepunkte gefunden. Radius vergrößern oder Filter ändern. Bereits konfigurierte Punkte werden nicht erneut angeboten.",
+      "select_one": "Mindestens einen Ladepunkt auswählen.",
+      "too_many_selected": "Maximal 50 Ladepunkte pro Auswahl.",
+      "invalid_selection": "Die Auswahl ist ungültig. Bitte neu suchen."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "available": "Frei",
+          "charging": "Lädt",
+          "occupied": "Besetzt",
+          "reserved": "Reserviert",
+          "blocked": "Blockiert",
+          "outoforder": "Gestört",
+          "inoperative": "Außer Betrieb",
+          "planned": "Geplant",
+          "removed": "Entfernt",
+          "unknown": "Unbekannt",
+          "static": "Keine Live-Daten"
+        }
+      },
+      "status_reported": {
+        "name": "Status gemeldet"
+      },
+      "max_power": {
+        "name": "Maximale Anschlussleistung"
+      },
+      "occupancy": {
+        "name": "Belegung"
+      },
+      "observed_hours": {
+        "name": "Beobachtete Zeit"
+      },
+      "occupied_hours": {
+        "name": "Beobachtete Belegtzeit"
+      },
+      "free_hours": {
+        "name": "Beobachtete Freizeiten"
+      },
+      "sessions": {
+        "name": "Beobachtete Belegungsbeginne"
+      },
+      "free_count": {
+        "name": "Freie Ladepunkte"
+      },
+      "known_count": {
+        "name": "Ladepunkte mit bekanntem Status"
+      },
+      "last_fetch": {
+        "name": "Letzter erfolgreicher Abruf"
+      }
+    },
+    "binary_sensor": {
+      "free": {
+        "name": "Verfügbar"
+      },
+      "data_healthy": {
+        "name": "Daten verfügbar"
+      }
+    }
+  }
+}

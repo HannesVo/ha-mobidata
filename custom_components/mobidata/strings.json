@@ -1,0 +1,130 @@
+{
+  "title": "MobiData Charge Points",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Find nearby charge points",
+        "description": "The map defaults to your HA home location. Move the search centre as needed. Coordinates and filters are sent to MobiData BW. No API key required. Connector power is not live power.",
+        "data": {
+          "name": "Selection name",
+          "location": "Search centre (map)",
+          "radius": "Search radius",
+          "operator": "Operator contains (optional)",
+          "min_power": "Minimum connector power",
+          "interval": "Polling interval",
+          "source_max_age": "Maximum source data age (0 = disable age check)"
+        }
+      },
+      "select": {
+        "title": "Choose charge points",
+        "description": "Found {count} charge points, sorted by distance. Select up to 50. Search again and change the selection later in Options.",
+        "data": {
+          "selected": "Charge points",
+          "new_search": "Change search instead of saving selection"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "API unavailable or rate limited. Try later or reduce the radius.",
+      "invalid_response": "The API returned unexpected data.",
+      "no_results": "No new charge points found. Increase radius or change filters. Points already configured elsewhere are excluded.",
+      "select_one": "Select at least one charge point.",
+      "too_many_selected": "Select at most 50 charge points.",
+      "invalid_selection": "Invalid selection. Please search again."
+    },
+    "abort": {
+      "already_configured": "This selection is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Find nearby charge points",
+        "description": "The map defaults to your HA home location. Move the search centre as needed. Coordinates and filters are sent to MobiData BW. No API key required. Connector power is not live power.",
+        "data": {
+          "name": "Selection name",
+          "location": "Search centre (map)",
+          "radius": "Search radius",
+          "operator": "Operator contains (optional)",
+          "min_power": "Minimum connector power",
+          "interval": "Polling interval",
+          "source_max_age": "Maximum source data age (0 = disable age check)"
+        }
+      },
+      "select": {
+        "title": "Choose charge points",
+        "description": "Found {count} charge points, sorted by distance. Select up to 50. Search again and change the selection later in Options.",
+        "data": {
+          "selected": "Charge points",
+          "new_search": "Change search instead of saving selection"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "API unavailable or rate limited. Try later or reduce the radius.",
+      "invalid_response": "The API returned unexpected data.",
+      "no_results": "No new charge points found. Increase radius or change filters. Points already configured elsewhere are excluded.",
+      "select_one": "Select at least one charge point.",
+      "too_many_selected": "Select at most 50 charge points.",
+      "invalid_selection": "Invalid selection. Please search again."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "available": "Available",
+          "charging": "Charging",
+          "occupied": "Occupied",
+          "reserved": "Reserved",
+          "blocked": "Blocked",
+          "outoforder": "Out of order",
+          "inoperative": "Inoperative",
+          "planned": "Planned",
+          "removed": "Removed",
+          "unknown": "Unknown",
+          "static": "No live data"
+        }
+      },
+      "status_reported": {
+        "name": "Status reported"
+      },
+      "max_power": {
+        "name": "Maximum connector power"
+      },
+      "occupancy": {
+        "name": "Occupancy"
+      },
+      "observed_hours": {
+        "name": "Observed time"
+      },
+      "occupied_hours": {
+        "name": "Observed occupied time"
+      },
+      "free_hours": {
+        "name": "Observed free time"
+      },
+      "sessions": {
+        "name": "Observed occupancy starts"
+      },
+      "free_count": {
+        "name": "Available charge points"
+      },
+      "known_count": {
+        "name": "Charge points with known status"
+      },
+      "last_fetch": {
+        "name": "Last successful fetch"
+      }
+    },
+    "binary_sensor": {
+      "free": {
+        "name": "Available"
+      },
+      "data_healthy": {
+        "name": "Data available"
+      }
+    }
+  }
+}

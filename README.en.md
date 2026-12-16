@@ -1,5 +1,10 @@
 # MobiData Charge Points
 
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=HannesVo&repository=ha-mobidata&category=integration)
+[![Set up integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=mobidata)
+
+Install through **HACS** first, then use **Set up integration** to open the GUI. Restart HA first if prompted.
+
 Independent, read-only Home Assistant custom integration for public charging infrastructure from MobiData BW / OCPDB. It is not affiliated with Home Assistant, MobiData BW, NVBW or charging operators. Source code, docs and original icon are MIT licensed; API datasets retain their own licences. See [DATA_LICENSES.md](DATA_LICENSES.md).
 
 ## Install with HACS

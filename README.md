@@ -1,5 +1,10 @@
 # MobiData Ladepunkte für Home Assistant
 
+[![In HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=HannesVo&repository=ha-mobidata&category=integration)
+[![Integration einrichten](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=mobidata)
+
+Zuerst über **HACS** installieren, danach mit **Integration einrichten** den GUI-Dialog öffnen. Falls HA einen Neustart verlangt, diesen vorher durchführen.
+
 [![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=HannesVo&repository=ha-mobidata&category=integration)
 [![Tests](https://github.com/HannesVo/ha-mobidata/actions/workflows/tests.yml/badge.svg)](https://github.com/HannesVo/ha-mobidata/actions/workflows/tests.yml)
 [![Validation](https://github.com/HannesVo/ha-mobidata/actions/workflows/validate.yml/badge.svg)](https://github.com/HannesVo/ha-mobidata/actions/workflows/validate.yml)
